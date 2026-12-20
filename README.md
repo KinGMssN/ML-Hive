@@ -4,7 +4,7 @@
 
 <br/>
 
-![Projects](https://img.shields.io/badge/Projects-10-6366f1?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-11-6366f1?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1f7a8c?style=for-the-badge)
@@ -60,6 +60,7 @@ and change the number, name, task, model, score and repo link.
 | 8 | 📰 Fake News Prediction | NLP Classification | TF-IDF + Logistic Regression | ![](https://img.shields.io/badge/Accuracy-94.78%25-a78bfa?style=flat-square) | [Open](https://github.com/KinGMssN/Fake-News-Prediction-Model) |
 | 9 | 🪨 Rocks vs Mines Prediction | Signal Classification | Logistic Regression | ![](https://img.shields.io/badge/Accuracy-76.2%25-38bdf8?style=flat-square) | [Open](https://github.com/KinGMssN/Rocks-vs-Mines-Prediction-Model) |
 | 10 | 🎥 Footfall & Congestion Heatmapping | Computer Vision | YOLOv8 + ByteTrack | ![](https://img.shields.io/badge/HackAP-3rd%20Place-f59e0b?style=flat-square) | [Open](https://github.com/KinGMssN/Footfall-Density-Congestion-Heatmapping-from-Low-Quality-CCTV) |
+| 11 | 🏥 Medical Insurance Cost Prediction | Regression | Linear Regression | ![](https://img.shields.io/badge/R%C2%B2-0.744-34d399?style=flat-square) | [Open](https://github.com/KinGMssN/Medical-Insurance-Cost-Prediction-Model) |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -82,8 +83,9 @@ House Price Prediction      R2  0.837   █████████████�
 Loan Status Prediction      Acc 79.2%   ████████████████░░░░
 Diabetes Prediction         Acc 77.3%   ███████████████░░░░░
 Rocks vs Mines Prediction   Acc 76.2%   ███████████████░░░░░ *
+Medical Insurance Cost      R2  0.744   ███████████████░░░░░
 ─────────────────────────────────────────────────────────────
-Footfall & Congestion
+Footfall & Congestion       🥉 3rd Place, HackAP Hackathon 2026
 ```
 
 > Acc = test accuracy · R2 = test R² (shown as a percentage in the bar)
@@ -242,6 +244,20 @@ Footfall & Congestion
 
 🔗 **[Footfall-Density-Congestion-Heatmapping-from-Low-Quality-CCTV](https://github.com/KinGMssN/Footfall-Density-Congestion-Heatmapping-from-Low-Quality-CCTV)**
 
+---
+
+### 11. 🏥 Medical Insurance Cost Prediction
+**Predicts yearly medical insurance charges from age, sex, BMI, number of children, smoking status and region.**
+
+| | |
+|---|---|
+| **Model** | Linear Regression |
+| **Data** | 1,338 records, 6 features, 80/20 train-test split |
+| **Test R²** | **0.744** |
+| **You will learn** | Encoding categorical columns, and reading model coefficients to see that smoking status drives cost the most |
+
+🔗 **[Medical-Insurance-Cost-Prediction-Model](https://github.com/KinGMssN/Medical-Insurance-Cost-Prediction-Model)**
+
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🎓 Learn by Topic
@@ -250,7 +266,7 @@ Pick a topic and follow the projects in order.
 
 | Topic | Start here | Then | Finally |
 |-------|-----------|------|---------|
-| **Regression** | 🚗 Car Price | 🏠 House Price | 🪙 Gold Price |
+| **Regression** | 🏥 Medical Insurance | 🚗 Car Price | 🏠 House Price, then 🪙 Gold Price |
 | **Classification** | 🍷 Wine Quality | 🩺 Diabetes | 🏦 Loan Status |
 | **Imbalanced data & evaluation** | 💳 Credit Card Fraud | 🏦 Loan Status (baseline check) | 🪨 Rocks vs Mines (small test set) |
 | **NLP** | 📰 Fake News | | |
@@ -267,6 +283,7 @@ Pick a topic and follow the projects in order.
 | Beating a naive baseline | 🏦 Loan |
 | Spotting an over-optimistic evaluation | 🪙 Gold |
 | Comparing Linear Regression and Lasso | 🚗 Car |
+| Encoding categories and reading model coefficients | 🏥 Medical Insurance |
 | Text vectorisation with TF-IDF | 📰 Fake News |
 | Reading results from a tiny test set | 🪨 Rocks vs Mines |
 | Detection, tracking and calibration in one pipeline | 🎥 Footfall |
@@ -281,7 +298,7 @@ Pick a topic and follow the projects in order.
 | XGBoost | Ensemble (boosting) | House Price |
 | Logistic Regression | Linear classifier | Fraud, Fake News, Rocks vs Mines |
 | Linear SVM | Margin-based classifier | Diabetes, Loan Status |
-| Linear Regression | Linear regressor | Car Price |
+| Linear Regression | Linear regressor | Car Price, Medical Insurance |
 | Lasso | Regularised linear regressor | Car Price (compared) |
 | TF-IDF | Text feature extraction | Fake News |
 | YOLOv8 | Deep learning object detection | Footfall |
@@ -296,6 +313,8 @@ Pick a topic and follow the projects in order.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1f7a8c?style=flat-square)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
